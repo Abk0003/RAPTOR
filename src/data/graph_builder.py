@@ -55,7 +55,7 @@ def build_graph(url,max_tokens = MAX_TOKENS):
         X = []
         for name, ntype in zip(name, ntype):
             feature = []
-            feature += one_hot(type, 4)
+            feature += one_hot(ntype, 4)
             feature.append(shannon_entropy(name))
             feature.append(len(name))
             X.append(feature)
