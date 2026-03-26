@@ -1,9 +1,11 @@
+#BUILDING NODES, EDGES AND CREATING NODE-EDGE RELATIONS OF OUR GRAPH
 import os
 import pandas as pd
 import torch
 from torch_geometric.data import Data
 from tqdm import tqdm
 
+#IMPORTING CONST AND FUNCTIONS FROM FEATURES.PY
 from features import (
     HOST,
     TOKEN,
